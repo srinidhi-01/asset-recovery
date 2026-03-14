@@ -220,3 +220,25 @@ Aspiring **Full Stack Developer** passionate about building scalable web applica
 ## License
 
 This project is created for **learning and demonstration purposes**.
+## Application Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
+
+### Register Page
+![Register Page](screenshots/register.png)
+
+### Upload Item
+![Upload Item](screenshots/upload.png)
+
+### Success Stories
+![Success Stories](screenshots/success.png)
+
+### PostgreSQL Database
+![PostgreSQL](screenshots/pg4.png)
+
+### pgAdmin Dashboard
+![pgAdmin](screenshots/pg4-admin.png)
